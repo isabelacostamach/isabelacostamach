@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Oi, eu sou a Bela! Entre dados, tecnologia e negócios, construindo soluções com propósito. Mais de 2 anos no mercado financeiro. Em foco: Engenharia de Dados.">
+  <defs>
+    <filter id="bb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="45"/></filter>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#03060a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#03060a" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="dot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6fd3e0"/><stop offset="1" stop-color="#f4b9c4"/>
+    </linearGradient>
+  </defs>
+  
+  <clipPath id="c0"><rect x="0" y="0" width="784" height="300" rx="20"/></clipPath>
+  <g clip-path="url(#c0)">
+    <rect x="0" y="0" width="784" height="300" fill="#060a0f"/>
+    <g filter="url(#bb)"><ellipse cx="120" cy="290" rx="260" ry="120" fill="#f4a9b8" fill-opacity="0.5"/><ellipse cx="640" cy="30" rx="260" ry="110" fill="#6fd3e0" fill-opacity="0.38"/><ellipse cx="420" cy="230" rx="240" ry="100" fill="#0c5a8a" fill-opacity="0.55"/></g>
+    <rect x="0" y="0" width="784" height="300" fill="url(#shade)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="783" height="299" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="44" y="64" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="12" letter-spacing="5" fill="#8fa5b5">OI, EU SOU A BELA</text>
+  <text x="44" y="146" font-family='"Inter","Segoe UI","Helvetica Neue",Arial,sans-serif' font-size="38" font-weight="600" fill="#ffffff">Entre dados, tecnologia</text>
+  <text x="44" y="192" font-family='"Inter","Segoe UI","Helvetica Neue",Arial,sans-serif' font-size="38" font-weight="600" fill="#ffffff">e negócios.</text>
+  <text x="44" y="250" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="14" fill="#a9bccb">&gt; construindo soluções com propósito_</text>
+
+  
+  <clipPath id="c1"><rect x="800" y="0" width="400" height="142" rx="20"/></clipPath>
+  <g clip-path="url(#c1)">
+    <rect x="800" y="0" width="400" height="142" fill="#060a0f"/>
+    <g filter="url(#bb)"><ellipse cx="980" cy="150" rx="160" ry="70" fill="#6fd3e0" fill-opacity="0.4"/><ellipse cx="1180" cy="20" rx="120" ry="80" fill="#f4b9c4" fill-opacity="0.4"/></g>
+    <rect x="800" y="0" width="400" height="142" fill="url(#shade)"/>
+  </g>
+  <rect x="800.5" y="0.5" width="399" height="141" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="1166" cy="40" r="9" fill="url(#dot)"/>
+  <text x="828" y="46" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="11" letter-spacing="4" fill="#8fa5b5">MERCADO FINANCEIRO</text>
+  <text x="828" y="98" font-family='"Inter","Segoe UI","Helvetica Neue",Arial,sans-serif' font-size="40" font-weight="700" fill="#ffffff">+2 anos</text>
+  <text x="828" y="124" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="12" fill="#a9bccb">de experiência</text>
+
+  
+  <clipPath id="c2"><rect x="800" y="158" width="400" height="142" rx="20"/></clipPath>
+  <g clip-path="url(#c2)">
+    <rect x="800" y="158" width="400" height="142" fill="#060a0f"/>
+    <g filter="url(#bb)"><ellipse cx="1000" cy="300" rx="170" ry="70" fill="#f4b9c4" fill-opacity="0.38"/><ellipse cx="860" cy="170" rx="150" ry="70" fill="#1f7ea3" fill-opacity="0.5"/></g>
+    <rect x="800" y="158" width="400" height="142" fill="url(#shade)"/>
+  </g>
+  <rect x="800.5" y="158.5" width="399" height="141" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="1166" cy="198" r="9" fill="url(#dot)"/>
+  <text x="828" y="204" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="11" letter-spacing="4" fill="#8fa5b5">EM FOCO</text>
+  <text x="828" y="252" font-family='"Inter","Segoe UI","Helvetica Neue",Arial,sans-serif' font-size="27" font-weight="700" fill="#ffffff">Engenharia de Dados</text>
+  <text x="828" y="282" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="12" fill="#a9bccb">pipelines · ETL · cloud · IA</text>
+</svg>

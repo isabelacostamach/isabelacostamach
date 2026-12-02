@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Hi! Welcome to my GitHub profile — Isabela Costa Machado">
+  <defs>
+    <clipPath id="card"><rect width="1200" height="420" rx="22"/></clipPath>
+    <filter id="b1" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="70"/></filter>
+    <radialGradient id="vig" cx="0.5" cy="0.5" r="0.65">
+      <stop offset="0.35" stop-color="#03060a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#03060a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tc"><rect x="248" y="160" width="0" height="56">
+      <animate attributeName="width" dur="10.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0600;0.0675;0.0750;0.0825;0.0900;0.0975;0.1050;0.1125;0.1200;0.1275;0.1350;0.1425;0.1500;0.1575;0.1650;0.1725;0.1800;0.1875;0.1950;0.2025;0.2100;0.2175;0.2250;0.2325;0.2400;0.2475;0.2550;0.2625;0.2700;0.2775;0.2850;0.2925" values="0;22;44;66;88;110;132;154;176;198;220;242;264;286;308;330;352;374;396;418;440;462;484;506;528;550;572;594;616;638;660;682;704"/>
+    </rect></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="420" fill="#04070b"/>
+    <g filter="url(#b1)">
+      <ellipse cx="190" cy="360" rx="280" ry="150" fill="#1f7ea3" fill-opacity="0.55"/>
+      <ellipse cx="620" cy="120" rx="320" ry="130" fill="#0c5a8a" fill-opacity="0.55"/>
+      <ellipse cx="1040" cy="330" rx="260" ry="150" fill="#f4b9c4" fill-opacity="0.38"/>
+      <ellipse cx="820" cy="420" rx="220" ry="90" fill="#6fd3e0" fill-opacity="0.35"/>
+      <ellipse cx="60" cy="60" rx="200" ry="100" fill="#06304f" fill-opacity="0.8"/>
+    </g>
+    <rect width="1200" height="420" fill="url(#vig)"/>
+    <g fill="none" stroke="#ffffff" stroke-opacity="0.05">
+      <circle cx="600" cy="205" r="150"/><circle cx="600" cy="205" r="240"/><circle cx="600" cy="205" r="340"/>
+    </g>
+
+    <g>
+      <animate attributeName="opacity" dur="10.0s" repeatCount="indefinite" keyTimes="0;0.92;0.97;1" values="1;1;0;0"/>
+      <g clip-path="url(#tc)">
+        <text x="248" y="205" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="36" fill="#ffffff" textLength="704" lengthAdjust="spacing">HI! WELCOME TO MY GITHUB PROFILE</text>
+      </g>
+      <rect x="250" y="170" width="3" height="40" fill="#bfeef3">
+        <animate attributeName="x" dur="10.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0600;0.0675;0.0750;0.0825;0.0900;0.0975;0.1050;0.1125;0.1200;0.1275;0.1350;0.1425;0.1500;0.1575;0.1650;0.1725;0.1800;0.1875;0.1950;0.2025;0.2100;0.2175;0.2250;0.2325;0.2400;0.2475;0.2550;0.2625;0.2700;0.2775;0.2850;0.2925" values="250;272;294;316;338;360;382;404;426;448;470;492;514;536;558;580;602;624;646;668;690;712;734;756;778;800;822;844;866;888;910;932;954"/>
+        <animate attributeName="opacity" dur="1s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5" values="1;0"/>
+      </rect>
+    </g>
+
+    <text x="600" y="262" text-anchor="middle" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="13" letter-spacing="7" fill="#7f95a6">ISABELA COSTA MACHADO</text>
+    
+    <rect x="454.1" y="306" width="77.0" height="30" rx="15" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="492.6" y="325" text-anchor="middle" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="13" fill="#b4c6d3">dados</text>
+    <rect x="545.1" y="306" width="109.8" height="30" rx="15" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="600.0" y="325" text-anchor="middle" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="13" fill="#b4c6d3">automação</text>
+    <rect x="668.9" y="306" width="77.0" height="30" rx="15" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="707.4" y="325" text-anchor="middle" font-family='"SFMono-Regular","JetBrains Mono",Consolas,"Liberation Mono",Menlo,monospace' font-size="13" fill="#b4c6d3">cloud</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>
